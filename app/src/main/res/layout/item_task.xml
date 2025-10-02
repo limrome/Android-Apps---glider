@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Чекбокс для завершения задачи -->
+    <CheckBox
+        android:id="@+id/taskComplete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Название задачи -->
+    <TextView
+        android:id="@+id/taskTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Task title"
+        android:textSize="18sp" />
+
+    <!-- Дедлайн задачи -->
+    <TextView
+        android:id="@+id/taskDeadline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Task deadline"
+        android:textSize="16sp" />
+
+    <!-- Категория задачи -->
+    <TextView
+        android:id="@+id/taskCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        android:textSize="16sp" />
+</LinearLayout>
